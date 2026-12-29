@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Extension for Azure DevOps Services that sets assembly information from a build.",
   "scripts": {
-    "test": "npm run build && mocha",
+    "test": "npm run build && npm exec -- mocha",
     "test:netcore-ci": "nyc --reporter=cobertura --reporter=html mocha --colors src/netcore/tests/index.js --reporter mocha-junit-reporter --reporter-option output=test-results.xml --timeout 10000",
     "app:netcore": "npm run build && node -r dotenv/config src/netcore/index.js dotenv_config_path=config/netcore.env --trace-warnings",
     "app:netframework": "npm run build && node -r dotenv/config src/netframework/index.js dotenv_config_path=config/netframework.env --trace-warnings",
@@ -49,19 +49,19 @@
     "all": true
   },
   "devDependencies": {
-    "dotenv": "17.2.1",
+    "dotenv": "17.2.3",
     "esm": "3.2.25",
     "jshint": "2.13.6",
-    "mocha": "11.7.1",
+    "mocha": "11.7.5",
     "mocha-junit-reporter": "2.2.1",
     "nyc": "17.1.0",
     "sync-request": "6.1.0",
-    "tfx-cli": "0.21.3",
+    "tfx-cli": "0.22.2",
     "ts-node": "10.9.2"
   },
   "dependencies": {
     "@types/mocha": "10.0.10",
-    "@types/node": "20.19.11",
+    "@types/node": "24.10.1",
     "@types/q": "1.5.8",
     "@types/uuid": "10.0.0",
     "@types/xml2js": "0.4.14",
@@ -69,6 +69,6 @@
     "@typescript-eslint/parser": "7.18.0",
     "eslint": "8.57.1",
     "glob-exec": "0.1.1",
-    "typescript": "5.1.6"
+    "typescript": "5.9.3"
   }
 }

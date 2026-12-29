@@ -1,4 +1,8 @@
 # Release Notes
+> **v4.0.0**
+> - Updated dependency packages.
+> - Target Node v24.  Requires Agent Version `v4.256.1` (Breaking Change).
+
 > **v3.4.1**
 > - Updated dependency packages.
 

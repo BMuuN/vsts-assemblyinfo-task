@@ -40,7 +40,7 @@ export class TelemetryService {
 
     trackMetric(key: string, value: number) {
         if (this.client) {
-            let data: appInsights.Contracts.MetricTelemetry = {
+            let data: appInsights.Contracts.MetricPointTelemetry = {
                 name: key,
                 value: value
             };

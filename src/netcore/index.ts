@@ -257,7 +257,7 @@ function setManifestData(model: models.NetCore, regEx: models.RegEx): void {
             const builder = new xml2js.Builder({ headless: true });
             const xml = builder.buildObject(result);
 
-            fs.writeFileSync(file, iconv.encode(xml, model.detectedFileEncoding, { addBOM: model.writeBOM, stripBOM: undefined, defaultEncoding: undefined }));
+            fs.writeFileSync(file, iconv.encode(xml, model.detectedFileEncoding, { addBOM: model.writeBOM, defaultEncoding: undefined }));
 
             const encodingResult = getFileEncoding(file);
             logger.debug(`Verify file encoding: ${encodingResult}`);
