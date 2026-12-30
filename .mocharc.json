@@ -1,5 +1,8 @@
 {
-    "spec": "src/**/tests/*.js",
+    "spec": [
+        "src/netcore/tests/index.js",
+        "src/netframework/tests/index.js"
+    ],
     "colors": true,
     "timeout": 999999,
     "recursive": false

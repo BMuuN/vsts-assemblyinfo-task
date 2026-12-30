@@ -213,7 +213,7 @@ function setManifestData(model: models.NetFramework, regEx: models.RegEx): void 
         result = processAttribute(file, result.fileContent, 'AssemblyConfiguration', regEx.word, model.configuration, model.insertAttributes, false);
         result = processAttribute(file, result.fileContent, 'AssemblyCopyright', regEx.word, model.copyright, model.insertAttributes, false);
 
-        fs.writeFileSync(file, iconv.encode(result.fileContent, model.detectedFileEncoding, { addBOM: model.writeBOM, stripBOM: undefined, defaultEncoding: undefined }));
+        fs.writeFileSync(file, iconv.encode(result.fileContent, model.detectedFileEncoding, { addBOM: model.writeBOM, defaultEncoding: undefined }));
 
         const encodingResult = getFileEncoding(file);
         logger.debug(`Verify file encoding: ${encodingResult}`);
